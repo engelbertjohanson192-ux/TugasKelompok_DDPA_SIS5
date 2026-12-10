@@ -1,6 +1,9 @@
 DEKLARASI PENGGUNAAN GENERATIVE AI (Gen AI)
 
-    Kami, selaku kelompok DDP 1 - A kelompok SIS 5, menyatakan bahwa pembuatan project kelompok DDP 1 Bazaar Optimizer APP dengan menggunakan generative AI sebagai alat bantu untuk membuat project ini. Kami bertanggung jawab atas seluruh isi tugas prject ini.
+    Kami, selaku kelompok DDP 1 - A kelompok SIS 5, menyatakan bahwa pembuatan project 
+    kelompok DDP 1 Bazaar Optimizer APP dengan menggunakan generative AI sebagai alat 
+    bantu untuk membuat project ini. Kami bertanggung jawab atas seluruh isi tugas 
+    prject ini.
 
     Berikut kami lampirkan link prompt AI kami:
     1. https://claude.ai/share/35cd8015-6e24-4ae3-a2a8-c089a8f46a49
